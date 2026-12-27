@@ -2,7 +2,7 @@
 
 Philosophical inquiry & reflection
 
-This repository maintains the Nuo Hub distribution recipe for `com.hihusky.Philosophist` on Linux x86-64. Desktop identifies this package as `philosophist`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.Philosophist` on Linux x86-64. Desktop identifies this package as `philosophist`. The publisher maintains the implementation separately.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.
