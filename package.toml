@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.Philosophist"
+runtime_id = "philosophist"
+kind = "role"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "dd28758fd243997a13f762f08691500f6bd8794e236a09c9ae22bd9701e51785"
+
+[files]
+"agent.toml" = "f5a584ad9f42142c112f2e148f85c1aebfa18739865d6362d3197ecd6bcd09ae"
+"prompt.md" = "6545ca58a37cfde2bba29bb42c19387d7b61f0d16689834203dd8b12c2e853db"
