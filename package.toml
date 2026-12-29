@@ -1,7 +1,7 @@
 schema = 1
 id = "io.github.runnuo.Philosophist"
 runtime_id = "philosophist"
-kind = "role"
+kind = "agent"
 version = "0.0.1"
 target = "linux-x86_64"
 digest = "dd28758fd243997a13f762f08691500f6bd8794e236a09c9ae22bd9701e51785"
